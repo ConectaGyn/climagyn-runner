@@ -36,6 +36,6 @@ store.ts      estado do jogo (Zustand)
 ## Contribuindo
 
 Veja [CONTRIBUTING.md](CONTRIBUTING.md).
-
+\n## Licença\n\n[MIT](LICENSE) © ConectaGyn\n
 ---
 ConectaGyn
